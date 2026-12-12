@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AI翻译</string>
+    <string name="title_activity_main">AI翻译</string>
+    <string name="package_name">com.fuzhuangjun207.aitranslation</string>
+    <string name="custom_url_scheme">com.fuzhuangjun207.aitranslation</string>
+</resources>
